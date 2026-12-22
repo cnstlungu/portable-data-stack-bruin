@@ -6,4 +6,4 @@
 # Superset 6.1 declares duckdb<2 for its [duckdb] extra. That extra is not
 # installed here, and duckdb-engine itself accepts 2.0.
 duckdb-engine==0.17.0
-duckdb==2.0.0
+duckdb==2.0.1
