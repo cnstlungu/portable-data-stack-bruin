@@ -103,7 +103,7 @@ Demo credentials are set in the .env file mentioned above.
 
 > **_NOTE:_**  For superset, the default credentials are: user = admin, password = admin
 
-5. You can also attach a shell to the bruin container and run [bruin CLI](https://getbruin.com/docs/bruin/) commands there
+5. You can also run ad-hoc [bruin CLI](https://getbruin.com/docs/bruin/) commands in a one-off container, e.g. `docker compose run --rm --no-deps bruin sh` or `docker compose run --rm --no-deps bruin bruin validate ./ecommerce/pipeline.yml`
 
 ## Overview of architecture
 

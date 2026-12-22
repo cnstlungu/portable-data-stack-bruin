@@ -53,7 +53,7 @@ SELECT
     p.current_price,
     COALESCE(SUM(oi.total_item_amount), 0) AS total_revenue,
     COALESCE(SUM(oi.quantity), 0) AS units_sold,
-    COALESCE(AVG(oi.price_at_purchase), 0) AS avg_price,
+    COALESCE(SUM(oi.total_item_amount) / NULLIF(SUM(oi.quantity), 0), 0) AS avg_price,
     COUNT(DISTINCT oi.order_id) AS order_count,
     MIN(oi.updated_at) AS first_sale_date,
     MAX(oi.updated_at) AS last_sale_date

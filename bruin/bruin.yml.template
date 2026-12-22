@@ -4,12 +4,12 @@ environments:
         connections:
             postgres:
                 - name: oltp
-                  username: $POSTGRES_USER
-                  password: $POSTGRES_PASSWORD
-                  host: $POSTGRES_HOST
+                  username: "$POSTGRES_USER"
+                  password: "$POSTGRES_PASSWORD"
+                  host: "$POSTGRES_HOST"
                   port: $POSTGRES_PORT
-                  database: $POSTGRES_DB
+                  database: "$POSTGRES_DB"
                   schema: public
             duckdb:
                 - name: olap
-                  path: $DUCKDB_FILE_PATH
+                  path: "$DUCKDB_FILE_PATH"

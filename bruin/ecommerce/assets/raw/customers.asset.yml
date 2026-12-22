@@ -4,7 +4,7 @@ parameters:
   destination: duckdb
   source_connection: oltp
   source_table: public.customers
-  incremental_strategy: merge
+  incremental_strategy: replace
 
 columns:
   - name: id
