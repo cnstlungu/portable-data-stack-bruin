@@ -4,14 +4,14 @@ parameters:
   destination: duckdb
   source_connection: oltp
   source_table: public.products
-  incremental_strategy: merge
+  incremental_strategy: replace
 
 columns:
   - name: id
     type: varchar
     primary_key: true
     description: "Unique product identifier"
-  - name: current_price
+  - name: price
     type: decimal
     description: "Current product price"
   - name: category
