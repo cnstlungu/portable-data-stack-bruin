@@ -46,15 +46,13 @@ OLAP (Data Warehouse)
    openssl rand -base64 42
    ```
 
-2. Rename `shared/db/datamart.duckdb.example` to `shared/db/datamart.duckdb` or init an empty database file there with that name.
-
-3. With **Docker Engine** installed, change directory to the root folder of the project (also the one that contains docker-compose.yml) and run
+2. With **Docker Engine** installed, change directory to the root folder of the project (also the one that contains docker-compose.yml) and run
 
     `docker compose up --build`
 
     Note that this may take several minutes to complete. Check out the console to see the progress.
 
-4. When the assets have been materialized, you can open the [Superset interface](http://localhost:8088). Open the dashboard to see the charts.
+3. When the assets have been materialized, you can open the [Superset interface](http://localhost:8088). Open the dashboard to see the charts.
 
 ![Superset](resources/dashboard.jpg "Superset")
 

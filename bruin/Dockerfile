@@ -1,8 +1,10 @@
-FROM python:3.11
+FROM python:3.12-slim
 
-# git for the entrypoint, curl for the CLI installer below, gettext-base for
-# envsubst. wget was here too and nothing ever called it.
-RUN apt-get update && apt-get install -y --no-install-recommends git curl gettext-base && rm -rf /var/lib/apt/lists/*
+# git for the entrypoint, curl and ca-certificates for the CLI installer below,
+# gettext-base for envsubst.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends git curl ca-certificates gettext-base \
+    && rm -rf /var/lib/apt/lists/*
 
 # Pin the CLI. With no tag the installer takes whatever is newest, so an
 # unpinned build is not reproducible; it fails loudly on an unknown tag.
